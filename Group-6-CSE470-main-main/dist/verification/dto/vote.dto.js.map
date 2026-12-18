@@ -1,0 +1,1 @@
+{"version":3,"file":"vote.dto.js","sourceRoot":"","sources":["../../../src/verification/dto/vote.dto.ts"],"names":[],"mappings":";;;;;;;;;AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,iBAAiB,CAAC;AACzC,OAAO,EAAE,YAAY,EAAE,MAAM,sCAAsC,CAAC;AAEpE,MAAM,OAAO,OAAO;IAElB,QAAQ,CAAe;CACxB;AADC;IADC,MAAM,CAAC,YAAY,EAAE,EAAE,OAAO,EAAE,0CAA0C,EAAE,CAAC;;yCACvD"}
